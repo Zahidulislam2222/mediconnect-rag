@@ -1,6 +1,6 @@
 # Isolated local-model target
 
-Updated 2026-10-13: independently reviewed source and local runtime tests passed. VPS deployment, actual model weights/output/dimensions, ingestion/retrieval and restore remain open.
+Updated 2026-10-13: independently reviewed source and local runtime tests passed. Deployment on a server, actual model weights/output/dimensions, ingestion/retrieval and restore remain open.
 
 This release design uses the existing VPS without adding hosting or paid provider usage. It is separate from the broad monitoring/security Compose stack. Deployment is gated on capacity, immutable image/model verification, local tests, independent review and current live drift evidence.
 

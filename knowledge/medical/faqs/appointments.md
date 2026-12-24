@@ -1,25 +1,21 @@
-# Appointment FAQs
+# Appointments
 
-## How do I book an appointment?
-Go to the Appointments page and select a doctor. Choose an available time slot, enter your payment method, and confirm. You'll receive a confirmation email immediately.
+Reviewed 2026-12-25 against the current software.
 
-## How do I reschedule an appointment?
-Go to Appointments > Upcoming, find your appointment, and click Reschedule. You can reschedule up to 2 hours before the appointment time at no extra charge.
+## How do I book a visit?
+Open Appointments, choose a specialty and a doctor, then a date and a free 30-minute time, and pay. Your identity must be verified first. A confirmation email follows once the booking is confirmed.
 
-## How do I cancel an appointment?
-Go to Appointments > Upcoming, find your appointment, and click Cancel. Cancellations made more than 2 hours before the appointment receive a full refund. Cancellations within 2 hours may incur a cancellation fee.
+## How do I move a visit to another time?
+There is no direct way. Cancel it, which is possible until 24 hours before it starts, and book a new time. If it starts in less than 24 hours, contact support.
 
-## How long are appointments?
-Standard consultations are 30 minutes. Your doctor may recommend follow-up appointments for ongoing care.
+## How do I cancel?
+You can cancel in Appointments up to 24 hours before the start. After that, contact support. If your doctor cancels a paid visit, your payment is refunded; Billing shows when the refund is confirmed.
 
-## Can I book an appointment for a family member?
-If you have a MediConnect Premium subscription with family sharing enabled, family members can book appointments using the shared discount. Each family member must have their own MediConnect account.
+## What if I miss a visit?
+If you have not joined within 10 minutes of the start time, the visit counts as missed and is not refunded automatically. If you think this is a mistake, or your doctor did not join, contact support.
 
-## What if I miss my appointment?
-Missed appointments (no-shows) are not eligible for refunds. We send reminders 24 hours and 1 hour before your appointment via email.
+## Which doctors can I book?
+Doctors whose papers were approved. Emergency care is not offered: call your local emergency number.
 
-## Can I see any doctor?
-Yes, all verified doctors on MediConnect are available for booking. You can filter by specialty, availability, and ratings.
-
-## How do video consultations work?
-After booking, click "Join" at your appointment time. Video consultations use Amazon Chime SDK for secure, HIPAA-compliant video calls. You need a device with a camera and microphone.
+## How does a video visit work?
+Open Appointments and choose Join, from 60 minutes before the start until 30 minutes after it. The app asks for your camera and microphone. The phone apps do not have video yet; use the Windows app.
