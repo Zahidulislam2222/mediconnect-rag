@@ -1,12 +1,17 @@
-# MediConnect Knowledge Services
+# MediConnect knowledge search
 
-LightRAG-based medical and codebase knowledge processing, isolated local-model runtime, and retained monitoring/security/backup tooling.
+Search and answers over approved texts for [MediConnect](https://mediconnect.zahidul-islam.com), with LightRAG and a language model that runs on an own machine. Medical texts and developer texts are kept in separate stores with separate access. The tools for monitoring, scans and backups are here as well.
 
-**Maintainer:** Zahidul Islam · [Platform documentation](https://github.com/Zahidulislam2222/mediconnect-infrastructure-production/blob/main/docs/README.md) · [Release acceptance](https://github.com/Zahidulislam2222/mediconnect-infrastructure-production/blob/main/docs/RELEASE-STATUS.md)
+**[All documents](https://github.com/Zahidulislam2222/mediconnect-infrastructure-production/blob/main/docs/README.md)** · **[AI rules](https://github.com/Zahidulislam2222/mediconnect-infrastructure-production/blob/main/docs/AI-GOVERNANCE.md)** · **[What is live](https://github.com/Zahidulislam2222/mediconnect-infrastructure-production/blob/main/docs/RELEASE-STATUS.md)** · Maintainer: [Zahidul Islam](https://github.com/Zahidulislam2222)
 
-## Current delivery — 2026-10-13
+## State, 25 December 2026
 
-The document processor and isolated runtime source are published and independently reviewed. Processor verification passed 98 regressions, type/lint/security checks and container/lifecycle checks. Actual local runtime verification covered authentication, workspace isolation, SDK deadlines, request privacy and container recreation. Live VPS deployment, selected-model output/dimensions, grounded ingestion/retrieval, monitoring and consistent recovery remain open.
+| Part | State |
+|---|---|
+| Source | Published and reviewed; 98 tests of the document processor passed in October 2026 |
+| Local run | Sign-in, separation of the two stores, time limits and restart checked |
+| Live service | Not running. The assistant of the website answers from its own approved texts and does not need this service |
+| Quality of the answers | Not accepted yet: needs reviewed content and a test with unseen questions |
 
 | Boundary | Entry point |
 |---|---|

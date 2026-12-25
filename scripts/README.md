@@ -1,6 +1,6 @@
 # Knowledge maintenance and recovery scripts
 
-Reviewed 2026-10-13. Inspect a script, its configuration, target project and effects before execution. Existing ingestion, monitoring, scanning and backup scripts belong to their documented deployment; they do not implicitly operate the isolated local-model release.
+Reviewed 2026-12-25. Inspect a script, its configuration, target project and effects before execution. Existing ingestion, monitoring, scanning and backup scripts belong to their documented deployment; they do not implicitly operate the isolated local-model release.
 
 Planning and read-only verification are distinct from ingestion, provider calls, container operations or writes. Obtain applicable data, operation and cost authorization before a state-changing run. Keep credentials out of command arguments and output; preserve failed-attempt evidence and reconcile partial effects before retrying.
 

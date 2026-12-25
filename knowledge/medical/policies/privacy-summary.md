@@ -1,40 +1,15 @@
-# MediConnect Privacy Summary
+# Privacy in short
 
-## What data we collect
-- Account information (name, email, date of birth)
-- Health records (allergies, immunizations, prescriptions, vitals)
-- Appointment history
-- Payment information (processed by Stripe — we never see card numbers)
-- Chat conversations with AI assistant
+Reviewed 2026-12-25. The full text is in [privacy and data](https://github.com/Zahidulislam2222/mediconnect-infrastructure-production/blob/main/docs/PRIVACY-AND-DATA.md). Accounts are by invitation and hold synthetic test data; do not enter real health data.
 
-## How we protect your data
-- All health data encrypted with AWS KMS (at rest and in transit)
-- PII masking in all logs (emails, phone numbers, SSNs automatically redacted)
-- 7-year audit trail for compliance
-- Two-factor authentication available
-- Browser data encrypted with AES-GCM 256-bit
-
-## Your rights (GDPR)
-- **Access** (Art 15): Export all your data as FHIR Bundle
-- **Erasure** (Art 17): Request complete data deletion with 30-day grace period
-- **Portability** (Art 20): Download data in standard FHIR format
-- **Consent** (Art 7): Manage your consent preferences at any time
-- **Withdraw** (Art 7): Withdraw consent without affecting prior processing
-
-## Data residency
-- US patients: us-east-1 (Virginia, USA)
-- EU patients: eu-central-1 (Frankfurt, Germany)
-- Data never crosses regions
-
-## AI chatbot
-- This chatbot is an AI assistant, not a medical professional
-- Conversations are logged for quality and compliance
-- Your messages are scrubbed of personal information before AI processing
-- Chat history is included in GDPR data export and erasure
-- The AI never stores your personal health information
-
-## Third parties
-- AWS: Infrastructure (HIPAA BAA signed)
-- Stripe: Payment processing (PCI-DSS Level 1)
-- Google Cloud: Analytics and AI fallback
-- No data sold to third parties. Ever.
+| Question | Answer |
+|---|---|
+| Which data? | Account, visits, records, messages, payments without card numbers, questions to the assistant |
+| Where? | Records of US accounts are stored in the US, records of EU accounts in the EU. Some outside companies, such as the payment and the model company, are not fixed to a region |
+| Who sees it? | You and doctors with a care relationship; opening a record is written down |
+| How protected? | Encrypted connection and storage, names, contact data and messages encrypted a second time, second factor at sign-in |
+| Can I get a copy? | Yes, in Settings, as a FHIR file |
+| Can I delete it? | You can ask in Settings; a person reviews it, and some records may have to be kept |
+| What does the assistant get? | Your text after recognised personal details are removed. Removal can miss something, so leave such details out. It is a program, not a person, and gives no diagnosis |
+| How long? | Assistant conversations end after 90 days; other periods are in the [data retention](https://github.com/Zahidulislam2222/mediconnect-infrastructure-production/blob/main/compliance/data-retention-policy.md) page |
+| Outside companies? | Listed in [vendors and agreements](https://github.com/Zahidulislam2222/mediconnect-infrastructure-production/blob/main/compliance/baa-readiness.md). No agreement for real health data has been signed yet |

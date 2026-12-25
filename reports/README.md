@@ -1,6 +1,6 @@
 # Security and verification reports
 
-Reviewed 2026-10-13. Scan outputs are evidence for their exact source, rules, target and time. They do not certify legal compliance or prove the absence of vulnerabilities.
+Reviewed 2026-12-25. Scan outputs are evidence for their exact source, rules, target and time. They do not certify legal compliance or prove the absence of vulnerabilities.
 
 Keep credentials, private infrastructure identifiers, patient material and raw sensitive diagnostics out of public reports. Preserve original restricted evidence privately and publish only reviewed summaries with scope, findings, disposition and unavailable gates.
 
